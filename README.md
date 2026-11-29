@@ -34,18 +34,18 @@ instead of silently distorting a report.
 
 | Category | Typical Lean signal |
 | --- | --- |
-| `unknown_identifier` | unknown identifier / unknown constant |
+| `placeholder_proof` | `sorry` / `admit` |
+| `timeout` | timed out / maximum heartbeats / maximum recursion depth |
 | `unknown_tactic` | unknown tactic |
 | `tactic_failure` | a recognized tactic failed to close the goal |
+| `unknown_identifier` | unknown identifier / unknown constant |
 | `type_mismatch` | type mismatch / application type mismatch |
 | `unsolved_goals` | unsolved goals / goals accomplished |
 | `parser_error` | unexpected token / failed to parse / invalid syntax |
-| `timeout` | timed out / maximum heartbeats / maximum recursion depth |
-| `placeholder_proof` | `sorry` / `admit` |
 | `other` | Any unmatched diagnostic |
 
 Signals are matched as case-insensitive substrings, and rules are checked in the
-order shown in `analyzer.py`, so the first matching category wins (for example,
+order listed above (the same order as `analyzer.py`), so the first matching category wins (for example,
 a diagnostic mentioning `sorry` is always `placeholder_proof`).
 
 The classifier is deliberately rule-based and transparent—not an LLM labeler.
