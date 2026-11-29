@@ -22,3 +22,4 @@ coverage.xml
 *.olean
 *.log
 *.swp
+.ipynb_checkpoints/
