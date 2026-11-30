@@ -57,8 +57,8 @@ Requires Python 3.10 or newer; there are no third-party dependencies. The
 commands below work unchanged in PowerShell, bash, and zsh.
 
 ```powershell
-git clone https://github.com/josephreggy23-coder/Lean-Proof-Diagnostics-Explorer.git
-cd Lean-Proof-Diagnostics-Explorer
+git clone https://github.com/josephreggy23-coder/lean-diagnostics.git
+cd lean-diagnostics
 python -m pip install -e .
 python -m proof_diagnostics examples/real_run.jsonl
 ```
@@ -134,6 +134,6 @@ to obtain repair statistics; this project never fabricates them.
 ## Relationship to the companion project
 
 This repository consumes the JSONL attempt artifacts from
-[Autoformalization and Iterative Proof Repair with Lean and Language Models](https://github.com/josephreggy23-coder/Autoformalization-and-Iterative-Proof-Repair-with-Lean-and-Language-Models).
+[Autoformalization and Iterative Proof Repair with Lean and Language Models](https://github.com/josephreggy23-coder/lean-proof-repair).
 Together, the projects provide a generation/verification loop and a transparent
 post-hoc analysis layer.
