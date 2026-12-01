@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Proof Diagnostics: verify track" width="100%"></p>
+
 # Lean Proof Diagnostics Explorer
 
 > Turn Lean compiler feedback into a compact, reproducible failure analysis.
