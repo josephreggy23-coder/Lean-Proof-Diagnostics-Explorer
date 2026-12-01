@@ -1,5 +1,7 @@
 <!-- umbrella-banner -->
-<p align="center"><img src=".github/banner-bw.png" alt="Failure-Mode Diagnostics for Language-Model Proof Attempts in Lean" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<p align="center"><img src=".github/banner-jr.png" alt="Failure-Mode Diagnostics for Language-Model Proof Attempts in Lean" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<!-- /umbrella-banner -->
+
 <!-- /umbrella-banner -->
 
 <!-- /umbrella-banner -->
